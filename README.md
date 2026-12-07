@@ -1,7 +1,7 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3178C6,100:D97757&height=180&section=header&text=Philipp%20Specht&fontSize=44&fontColor=ffffff&desc=Software%20Engineer%20%C2%B7%20Berlin&descAlignY=72&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:84B69D,50:6EA98E,100:428472&height=200&section=header&text=Philipp%20Specht&fontSize=44&fontColor=ffffff&fontAlignY=32&desc=Software%20Engineer%20%C2%B7%20Berlin&descAlignY=52&descSize=18" width="100%"/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=3178C6&center=true&vCenter=true&width=600&lines=REST+APIs+%26+integrations;TypeScript+%C2%B7+Node.js+%C2%B7+PostgreSQL;AI+automation;Open+to+SWE%2C+FDE+%26+Solutions+Engineering+roles" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=428472&center=true&vCenter=true&width=600&lines=REST+APIs+%26+integrations;TypeScript+%C2%B7+Node.js+%C2%B7+PostgreSQL;AI+automation;Open+to+SWE%2C+FDE+%26+Solutions+Engineering+roles" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -33,4 +33,4 @@
   <img src="https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=claude&logoColor=white"/>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D97757,100:3178C6&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:428472,50:6EA98E,100:84B69D&height=100&section=footer" width="100%"/>
