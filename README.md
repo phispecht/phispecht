@@ -1,10 +1,6 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:84B69D,50:6EA98E,100:428472&height=200&section=header&text=Philipp%20Specht&fontSize=44&fontColor=ffffff&fontAlignY=32&desc=Software%20Engineer%20%C2%B7%20Berlin&descAlignY=52&descSize=18" width="100%"/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=428472&center=true&vCenter=true&width=600&lines=REST+APIs+%26+integrations;TypeScript+%C2%B7+Node.js+%C2%B7+PostgreSQL;AI+automation;Open+to+SWE%2C+FDE+%26+Solutions+Engineering+roles" alt="Typing SVG" />
-</p>
-
-<p align="center">
   <a href="https://www.linkedin.com/in/philipp-sp/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
   <img src="https://img.shields.io/badge/Open_to-SWE_%7C_FDE_%7C_SE_roles-2EA44F?style=for-the-badge"/>
 </p>
