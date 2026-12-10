@@ -7,16 +7,16 @@
 
 ---
 
-### 💼 What I've worked on
+### What I've worked on
 - **4 years on a B2B SaaS platform:** designed and built REST APIs, backend services and integrations with Node.js, TypeScript and PostgreSQL
-- **🔗 Integrations:** connected DAM, PIM and cloud platforms with Adobe and Microsoft tools, mapping data between systems
-- **🚀 Early-stage startup:** built the first version of a recruitment platform (React, Node.js) and helped shape the roadmap
-- **🤖 AI automation:** an n8n workflow that uses the Claude API to analyze incoming data and replaced a manual daily task
+- **Integrations:** connected DAM, PIM and cloud platforms with Adobe and Microsoft tools, mapping data between systems
+- **Early-stage startup:** built the first version of a recruitment platform (React, Node.js) and helped shape the roadmap
+- **AI automation:** an n8n workflow that uses the Claude API to analyze incoming data and replaced a manual daily task
 
-### 🤝 How I work
+### How I work
 > I like working close to the people who use what I build, from understanding the problem to shipping the fix. I code AI-native with Claude Code in Cursor.
 
-### 🛠️ Stack
+### Stack
 <p align="center">
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
