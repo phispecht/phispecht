@@ -8,7 +8,7 @@
 ---
 
 ### What I've worked on
-- **4 years on a B2B SaaS platform:** designed and built REST APIs, backend services and integrations with Node.js, TypeScript and PostgreSQL
+- **designed and built REST APIs, backend services and integrations with Node.js, TypeScript and PostgreSQL
 - **Integrations:** connected DAM, PIM and cloud platforms with Adobe and Microsoft tools, mapping data between systems
 - **Early-stage startup:** built the first version of a recruitment platform (React, Node.js) and helped shape the roadmap
 - **AI automation:** an n8n workflow that uses the Claude API to analyze incoming data and replaced a manual daily task
